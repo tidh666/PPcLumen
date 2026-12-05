@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#05070f">
+<title>PPcLumen — Lumen Keep</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="game2d"></canvas>
+<div id="three3d"></div>
+
+<!-- HUD -->
+<div id="hud" class="hidden">
+  <div id="hudTop">
+    <div class="barWrap"><div class="barLabel">HP</div><div class="bar hp"><div id="hpFill"></div></div></div>
+    <div class="barWrap"><div class="barLabel">TURBO</div><div class="bar turbo"><div id="turboFill"></div></div></div>
+    <div id="crystalCount">💎 0/5</div>
+  </div>
+  <button id="btnMenuHud">MENÚ</button>
+</div>
+
+<!-- Controles táctiles -->
+<div id="touch" class="hidden">
+  <div id="joyZone"><div id="joyBase" class="hidden"><div id="joyKnob"></div></div></div>
+  <div id="btnCol">
+    <button id="btnFlare">FLARE</button>
+    <button id="btnTurbo">TURBO</button>
+  </div>
+</div>
+
+<!-- Menú -->
+<div id="menu">
+  <div id="menuInner">
+    <h1>PPcLumen</h1>
+    <h2>LUMEN KEEP</h2>
+    <p class="tag">Recoge 5 cristales · Abre el portal · Escapa de los espectros</p>
+    <button class="big" id="btn2d">JUGAR 2D</button>
+    <button class="big" id="btn3d">JUGAR 3D</button>
+    <p class="hint">Móvil: joystick + TURBO + FLARE<br>PC: WASD/flechas · Shift turbo · Espacio flare</p>
+  </div>
+</div>
+
+<!-- Final de partida -->
+<div id="overlay" class="hidden">
+  <div id="overlayInner">
+    <h1 id="ovTitle"></h1>
+    <p id="ovText"></p>
+    <button class="big" id="btnRetry">REINTENTAR</button>
+    <button class="big" id="btnMenu2">MENÚ</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="js/map.js"></script>
+<script src="js/input.js"></script>
+<script src="js/render.js"></script>
+<script src="js/render3d.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
